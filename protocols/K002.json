@@ -1,0 +1,70 @@
+{
+  "protocol_id": "K002",
+  "title": "Kitchen Countertop - Stubborn Grease",
+  "item_type": "Kitchen Counter",
+  "material": "Laminate",
+  "mess_type": "Grease buildup",
+  "severity_range_supported": [2, 3],
+  "household_safe": true,
+  "pro_required": false,
+  "risk": {
+    "damage_risk": "low",
+    "chemical_risk": "low",
+    "spot_test_required": false
+  },
+  "supplies": {
+    "required": ["Baking soda", "Dish soap", "Water", "Microfiber cloth", "Soft sponge"],
+    "optional": ["White vinegar"],
+    "substitutions": {
+      "Baking soda": ["Bar Keeper's Friend"]
+    }
+  },
+  "avoid": {
+    "avoid_chemicals": ["Bleach", "Ammonia"],
+    "avoid_methods": ["Steel wool", "Abrasive scrubbing"]
+  },
+  "steps": [
+    {
+      "step_number": 1,
+      "instruction": "Make paste: 3 parts baking soda, 1 part water",
+      "dwell_time_seconds": 60
+    },
+    {
+      "step_number": 2,
+      "instruction": "Apply paste to greasy areas with your fingers or soft cloth",
+      "caution_note": "Use gentle pressure, do not scrub hard"
+    },
+    {
+      "step_number": 3,
+      "instruction": "Let paste sit for 5 minutes",
+      "dwell_time_seconds": 300,
+      "caution_note": "Do not let it dry completely"
+    },
+    {
+      "step_number": 4,
+      "instruction": "Gently scrub with damp sponge in circular motions",
+      "caution_note": "Avoid abrasive scrubbing pads"
+    },
+    {
+      "step_number": 5,
+      "instruction": "Wipe clean with microfiber cloth dampened with water"
+    },
+    {
+      "step_number": 6,
+      "instruction": "Spray with dish soap solution and wipe to remove any residue"
+    },
+    {
+      "step_number": 7,
+      "instruction": "Dry completely with clean towel"
+    }
+  ],
+  "escalation": {
+    "retry_limit": 1,
+    "escalation_protocol_reference": "K003"
+  },
+  "confidence_handling": {
+    "confidence_threshold": 0.70,
+    "clarifying_questions": ["Is the grease fresh or old and hardened?"],
+    "safe_fallback_protocol_reference": "K001"
+  }
+}

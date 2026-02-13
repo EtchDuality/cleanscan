@@ -1,0 +1,70 @@
+{
+  "protocol_id": "SAFE_001",
+  "title": "Universal Safe Cleaning Method",
+  "item_type": "Any Surface",
+  "material": "Unknown",
+  "mess_type": "General dirt",
+  "severity_range_supported": [1, 2],
+  "household_safe": true,
+  "pro_required": false,
+  "risk": {
+    "damage_risk": "low",
+    "chemical_risk": "low",
+    "spot_test_required": true
+  },
+  "supplies": {
+    "required": ["Mild dish soap", "Water", "Soft microfiber cloth"],
+    "optional": [],
+    "substitutions": {
+      "Mild dish soap": ["Castile soap", "Baby shampoo"]
+    }
+  },
+  "avoid": {
+    "avoid_chemicals": ["Bleach", "Ammonia", "Acids", "Solvents", "Abrasive cleaners"],
+    "avoid_methods": ["Scrubbing", "Soaking", "High heat"]
+  },
+  "steps": [
+    {
+      "step_number": 1,
+      "instruction": "SPOT TEST FIRST: Test in hidden area and wait 10 minutes",
+      "dwell_time_seconds": 600,
+      "caution_note": "CRITICAL: Do not proceed if any discoloration, damage, or reaction occurs"
+    },
+    {
+      "step_number": 2,
+      "instruction": "Mix 1 drop of mild dish soap with 1 cup warm water"
+    },
+    {
+      "step_number": 3,
+      "instruction": "Dampen microfiber cloth with solution (do not soak)",
+      "caution_note": "Cloth should be damp, not dripping wet"
+    },
+    {
+      "step_number": 4,
+      "instruction": "Gently wipe surface with light pressure",
+      "caution_note": "Do not scrub or rub hard"
+    },
+    {
+      "step_number": 5,
+      "instruction": "Immediately wipe with clean damp cloth to remove soap"
+    },
+    {
+      "step_number": 6,
+      "instruction": "Pat dry with soft, dry cloth",
+      "caution_note": "Do not let air dry - may leave water marks"
+    }
+  ],
+  "escalation": {
+    "retry_limit": 1,
+    "escalation_protocol_reference": null
+  },
+  "confidence_handling": {
+    "confidence_threshold": 0.70,
+    "clarifying_questions": [
+      "Can you identify the material (plastic, metal, wood, fabric, etc.)?",
+      "Is this a valuable or sentimental item?",
+      "Does it have any special coatings or finishes?"
+    ],
+    "safe_fallback_protocol_reference": null
+  }
+}

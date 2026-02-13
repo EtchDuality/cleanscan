@@ -1,0 +1,67 @@
+{
+  "protocol_id": "K001",
+  "title": "Kitchen Countertop - General Cleaning",
+  "item_type": "Kitchen Counter",
+  "material": "Laminate",
+  "mess_type": "Daily grime",
+  "severity_range_supported": [1, 2],
+  "household_safe": true,
+  "pro_required": false,
+  "risk": {
+    "damage_risk": "low",
+    "chemical_risk": "low",
+    "spot_test_required": false
+  },
+  "supplies": {
+    "required": ["Dish soap", "Water", "Microfiber cloth"],
+    "optional": ["Baking soda", "White vinegar"],
+    "substitutions": {
+      "Dish soap": ["All-purpose cleaner", "Castile soap"]
+    }
+  },
+  "avoid": {
+    "avoid_chemicals": ["Bleach", "Ammonia", "Abrasive cleaners"],
+    "avoid_methods": ["Scrubbing with steel wool", "Using harsh scouring pads"]
+  },
+  "steps": [
+    {
+      "step_number": 1,
+      "instruction": "Clear all items from the countertop",
+      "caution_note": "Check for hidden spills under appliances"
+    },
+    {
+      "step_number": 2,
+      "instruction": "Mix warm water with 2-3 drops of dish soap in spray bottle",
+      "dwell_time_seconds": 30
+    },
+    {
+      "step_number": 3,
+      "instruction": "Spray solution evenly across entire surface",
+      "dwell_time_seconds": 60,
+      "caution_note": "Allow solution to sit for 1 minute to break down grease"
+    },
+    {
+      "step_number": 4,
+      "instruction": "Wipe in circular motions with microfiber cloth",
+      "caution_note": "Start from back corner and work toward front"
+    },
+    {
+      "step_number": 5,
+      "instruction": "Rinse cloth with clean water and wipe again to remove soap residue"
+    },
+    {
+      "step_number": 6,
+      "instruction": "Dry completely with clean, dry microfiber cloth",
+      "caution_note": "Water left to air dry can leave streaks"
+    }
+  ],
+  "escalation": {
+    "retry_limit": 2,
+    "escalation_protocol_reference": "K002"
+  },
+  "confidence_handling": {
+    "confidence_threshold": 0.70,
+    "clarifying_questions": ["Is the surface laminate, granite, or quartz?"],
+    "safe_fallback_protocol_reference": "SAFE_001"
+  }
+}

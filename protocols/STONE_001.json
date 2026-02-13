@@ -1,0 +1,82 @@
+{
+  "protocol_id": "STONE_001",
+  "title": "Natural Stone - pH-Neutral Safe Cleaning",
+  "item_type": "Natural Stone",
+  "material": "Marble, Granite, Limestone, or Travertine",
+  "mess_type": "General cleaning",
+  "severity_range_supported": [1, 2],
+  "household_safe": true,
+  "pro_required": false,
+  "risk": {
+    "damage_risk": "medium",
+    "chemical_risk": "low",
+    "spot_test_required": true
+  },
+  "supplies": {
+    "required": ["pH-neutral stone cleaner OR mild dish soap", "Water", "Soft microfiber cloth"],
+    "optional": ["Stone sealer (for maintenance)"],
+    "substitutions": {
+      "pH-neutral stone cleaner": ["Mild dish soap (pH 7)"]
+    }
+  },
+  "avoid": {
+    "avoid_chemicals": [
+      "Vinegar",
+      "Lemon juice",
+      "Any acids",
+      "Bleach",
+      "Ammonia",
+      "Generic all-purpose cleaners"
+    ],
+    "avoid_methods": [
+      "Abrasive scrubbing",
+      "Steel wool",
+      "Scouring pads",
+      "Prolonged water contact"
+    ]
+  },
+  "steps": [
+    {
+      "step_number": 1,
+      "instruction": "SPOT TEST: Apply cleaner to inconspicuous area and wait 10 minutes",
+      "dwell_time_seconds": 600,
+      "caution_note": "STOP if you see any etching, dullness, or discoloration"
+    },
+    {
+      "step_number": 2,
+      "instruction": "Mix pH-neutral cleaner with water per product instructions OR 1 drop dish soap in 2 cups water"
+    },
+    {
+      "step_number": 3,
+      "instruction": "Dampen soft microfiber cloth with solution (wring out excess)",
+      "caution_note": "Stone should never be soaked with water"
+    },
+    {
+      "step_number": 4,
+      "instruction": "Wipe gently in straight lines, not circles",
+      "caution_note": "Avoid excessive pressure"
+    },
+    {
+      "step_number": 5,
+      "instruction": "Immediately rinse with clean damp cloth"
+    },
+    {
+      "step_number": 6,
+      "instruction": "Dry thoroughly with soft, dry cloth",
+      "caution_note": "Water left on stone can cause staining or etching"
+    }
+  ],
+  "escalation": {
+    "retry_limit": 1,
+    "escalation_protocol_reference": null
+  },
+  "confidence_handling": {
+    "confidence_threshold": 0.70,
+    "clarifying_questions": [
+      "Is this natural stone or engineered/laminate that looks like stone?",
+      "Has it been sealed recently?",
+      "Do you know the exact type of stone?"
+    ],
+    "safe_fallback_protocol_reference": "SAFE_001"
+  }
+}
